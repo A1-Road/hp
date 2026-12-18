@@ -2,8 +2,8 @@
 import { useEffect } from "react";
 type FormInstance={getFormId:()=>string;setExtraSubmissionMetadata:(metadata:Record<string,string>)=>void;};
 declare global {interface Window {HubSpotFormsV4?:{getForms:()=>FormInstance[];getFormFromEvent:(event:Event)=>FormInstance;};}}
-type HubspotFormProps={portalId:string;formId:string;region?:string;topic?:string};
-export default function HubspotForm({portalId,formId,region="na2",topic="general"}:HubspotFormProps){
+type HubspotFormProps={portalId:string;formId:string;region?:string;topic?:string;frame?:boolean};
+export default function HubspotForm({portalId,formId,region="na2",topic="general",frame=true}:HubspotFormProps){
  const src=`https://js-${region}.hsforms.net/forms/embed/${portalId}.js`;
  useEffect(()=>{
   function annotate(form:FormInstance){if(form.getFormId()===formId)form.setExtraSubmissionMetadata({inquiry_type:topic,source:"a-oneroad.com"});}
@@ -17,5 +17,7 @@ export default function HubspotForm({portalId,formId,region="na2",topic="general
   // Retain the shared embed script across route changes; remove our listener only.
   return ()=>window.removeEventListener("hs-form-event:on-ready",ready);
  },[src,formId,topic]);
+ // frame=false: the page markup already holds the .hs-form-frame element; only load the script.
+ if(!frame)return null;
  return <div className="hs-form-frame" data-region={region} data-form-id={formId} data-portal-id={portalId}/>;
 }

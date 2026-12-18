@@ -34,50 +34,17 @@ const nextConfig = {
     ];
   },
   async redirects() {
-    return [
-      ...["/bpo", "/service/bpo", "/mold-storage", "/service/automotive"].map((source) => ({source, destination: "/service", permanent:true})),
-      ...["/en/bpo", "/en/service/bpo", "/en/mold-storage", "/en/service/automotive"].map((source) => ({source, destination: "/en/service", permanent:true})),
-      {
-        source: "/works",
-        destination: "/case",
-        permanent: true,
-      },
-      {
-        source: "/about",
-        destination: "/about-us",
-        permanent: true,
-      },
-      {
-        source: "/news",
-        destination: "/media-and-events",
-        permanent: true,
-      },
-      {
-        source: "/services",
-        destination: "/",
-        permanent: true,
-      },
-      {
-        source: "/case",
-        destination: "/service",
-        permanent: true,
-      },
-      {
-        source: "/media-and-events",
-        destination: "/",
-        permanent: true,
-      },
-      {
-        source: "/admin/works",
-        destination: "/admin/case",
-        permanent: true,
-      },
-      {
-        source: "/admin/news",
-        destination: "/admin/media-and-events",
-        permanent: true,
-      },
-    ];
+    // 2026-12 redesign: pages of the former VAD site now point to the closest new page.
+    const moved = {
+      "/global-vendors": "/", "/service": "/case-study", "/service/manufacturing": "/case-study", "/technologies": "/",
+      "/strategy": "/about-us", "/bpo": "/case-study", "/service/bpo": "/case-study", "/mold-storage": "/",
+      "/service/automotive": "/tamra-craft", "/services": "/case-study", "/case": "/case-study", "/works": "/case-study",
+      "/media-and-events": "/", "/news": "/", "/about": "/about-us",
+    };
+    return Object.entries(moved).flatMap(([source, destination]) => [
+      { source, destination, permanent: true },
+      ...["en", "zh"].map((l) => ({ source: `/${l}${source}`, destination: `/${l}${destination === "/" ? "" : destination}`, permanent: true })),
+    ]);
   },
 };
 

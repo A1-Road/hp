@@ -2,5 +2,6 @@ import "server-only";
 import { headers } from "next/headers";
 import type { SiteLocale } from "@/lib/site-locale";
 export async function getSiteLocale(): Promise<SiteLocale> {
-  return (await headers()).get("x-site-locale") === "en" ? "en" : "ja";
+  const value = (await headers()).get("x-site-locale");
+  return value === "en" || value === "zh" ? value : "ja";
 }
