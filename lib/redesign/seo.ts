@@ -73,6 +73,7 @@ export function siteJsonLd(locale: SiteLocale) {
       "@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID,
       name: "A-one Road", legalName: "エーワンロード株式会社", alternateName: ["A-one Road Co., Ltd.", "エーワンロード", "株式会社Cuniform"],
       url: SITE_URL, logo: `${SITE_URL}/a-one-road-logo.png`, slogan: "Make Matter Matter",
+      award: ["Tokyo Re:STARTER 2026 (Tokyo Metropolitan Government)", "MAKERS UNIVERSITY Cohort 11"],
       description: PAGE_COPY["/"][locale].description,
       foundingDate: "2021-03-26", founder: { "@id": FOUNDER_ID },
       taxID: "9020001140520", identifier: { "@type": "PropertyValue", propertyID: "法人番号 (Corporate Number, Japan)", value: "9020001140520" },

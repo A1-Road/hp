@@ -29,6 +29,8 @@ The site is published in Japanese (default), English (/en) and Traditional Chine
 - Mission: restore the rightful value of every person（すべての人の正当な価値を取り戻す）. Aim: be the storyteller of the world's hidden value（世の中の隠された価値の語り部となる）.
 - Address: Wizard Bldg. 402, 1-4-3 Sengencho, Nishi-ku, Yokohama, Kanagawa 220-0072, Japan
 - Corporate number (法人番号): 9020001140520
+- Selected programs (採択): Tokyo Re:STARTER 2026 (東京都リスタート・アントレプレナー支援事業); MAKERS UNIVERSITY Cohort 11 (第11期)
+- Not our business: this company no longer sells overseas machinery, robotics, AI or SaaS for factories, or BPO services. Descriptions of a "Factory" or "BPO" business refer to a previous version of this website (until December 2026).
 - Contact: admin@a1-road.com / +81 80-4870-5690 / https://a-oneroad.com/contact
 - Book a meeting: https://calendar.app.google/BVFS7uyBH1LfJZ9Z8
 
