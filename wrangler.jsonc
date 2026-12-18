@@ -2,6 +2,12 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"main": ".open-next/worker.js",
 	"name": "a-one-road-website",
+	// Workers Builds runs `npm run build` (next build) then `npx wrangler deploy`.
+	// This turns the finished Next.js build into .open-next/ before wrangler uploads it,
+	// so the default build settings deploy the site without extra dashboard config.
+	"build": {
+		"command": "npx opennextjs-cloudflare build --skipNextBuild"
+	},
 	// esbuild's keep-names injects `__name(...)` calls into scripts that libraries
 	// stringify (next-themes' theme script), which throws `__name is not defined`
 	// in the browser and breaks hydration.
