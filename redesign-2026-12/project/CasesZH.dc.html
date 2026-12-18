@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>ケーススタディ</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital@0;1&amp;family=Jost:wght@400;500&amp;family=Noto+Serif+JP:wght@400;500&amp;family=Noto+Sans+JP:wght@400;500&amp;family=Noto+Serif+TC:wght@400;500&amp;family=Noto+Sans+TC:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f4ede1}
+a{color:#9b7a2a}
+@keyframes draw{0%,25%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes up{0%{opacity:0;transform:translateY(24px)}100%{opacity:1;transform:translateY(0)}}
+.gl{transform-origin:left center;transform:scaleX(0);animation:draw 2.4s cubic-bezier(.6,0,.2,1) .6s forwards}
+.cap{opacity:0;animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.btn{transition:background .3s,color .3s}.btn:hover{background:#9b7a2a!important;color:#f4ede1!important}
+@media (prefers-reduced-motion:reduce){.gl{animation:none;transform:none}.cap{animation:none;opacity:1}}
+</style>
+</helmet>
+<div style="width: 100%; background: #f4ede1; color: #1a1712; font-family: Jost, 'Noto Sans TC', sans-serif; position: relative">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 32px 56px">
+<a href="MainZH.dc.html" style="color: #1a1712; text-decoration: none; font-size: 13px; letter-spacing: 0.36em">A-ONE ROAD</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 36px; font-size: 11px; letter-spacing: 0.2em">
+<a href="#" style="color: #5c5850; text-decoration: none">AUTOMOBILI TAMRA ↗</a>
+<a href="CasesZH.dc.html" style="color: #1a1712; text-decoration: none">CASE STUDY</a>
+<a href="AboutZH.dc.html" style="color: #5c5850; text-decoration: none">ABOUT</a>
+<a href="ContactZH.dc.html" style="color: #5c5850; text-decoration: none">CONTACT</a>
+<span style="color: #8f897d"><a href="Cases.dc.html" style="color: #8f897d; text-decoration: none">JP</a> / <a href="CasesEN.dc.html" style="color: #8f897d; text-decoration: none">EN</a> / <a href="CasesZH.dc.html" style="color: #1a1712; text-decoration: none">繁中</a></span>
+</nav>
+</header>
+<div style="max-width: 1080px; margin: 0 auto; padding: 120px 56px 40px">
+<div style="font-family: Jost, sans-serif; font-size: 12px; letter-spacing: 0.3em; color: #6f6a60">CASE STUDY</div>
+<h1 style="margin: 20px 0 0; font-family: 'Noto Serif TC', serif; font-weight: 400; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.35">我們能做的事</h1>
+<div class="gl" style="margin-top: 40px; width: 160px; height: 1px; background: #9b7a2a"></div>
+<section class="cap" style="animation-delay:.1s; padding: 80px 0; border-top: 1px solid #d9cfbe">
+<div style="font-family: Jost, sans-serif; font-size: 12px; letter-spacing: 0.24em; color: #9b7a2a">CASE 01 ｜ 內容製作</div>
+<h2 style="margin: 20px 0 0; font-family: 'Noto Serif TC', serif; font-weight: 400; font-size: clamp(28px, 3vw, 42px); line-height: 1.45">讓世界看見職人的技藝與故事</h2>
+<div style="display: grid; grid-template-columns: minmax(0,1fr) 40px minmax(0,1fr); gap: 0; margin-top: 40px; align-items: stretch">
+<div style="border: 1px solid #d9cfbe; padding: 28px"><div style="font-size: 11px; letter-spacing: 0.24em; color: #8f897d">現在</div><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.9; color: #5c5850">技藝明明存在，卻從未化為文字或影像。海外買家看不出它究竟厲害在哪裡。</p></div>
+<div style="display: flex; align-items: center; justify-content: center; color: #9b7a2a; font-size: 18px">→</div>
+<div style="border: 1px solid #9b7a2a; padding: 28px"><div style="font-size: 11px; letter-spacing: 0.24em; color: #9b7a2a">交給我們之後</div><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.9; color: #1a1712">職人的話語與作品累積成文章與影像，讀者開始指名前來洽詢。</p></div>
+</div>
+<p style="margin: 28px 0 0; font-size: 15px; line-height: 1.9; color: #3d3a34">從採訪、撰文、攝影與影像、英文與繁體中文的發布，到經營讀者群，一站式支援。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 32px; margin-top: 28px"><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">一年1,000人</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">在專業媒體增加的訂閱者</div></div><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">每月5場</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">高階主管專訪</div></div></div>
+</section>
+<section class="cap" style="animation-delay:.2s; padding: 80px 0; border-top: 1px solid #d9cfbe">
+<div style="font-family: Jost, sans-serif; font-size: 12px; letter-spacing: 0.24em; color: #9b7a2a">CASE 02 ｜ 全球行銷</div>
+<h2 style="margin: 20px 0 0; font-family: 'Noto Serif TC', serif; font-weight: 400; font-size: clamp(28px, 3vw, 42px); line-height: 1.45">日本與海外，雙向開拓銷路</h2>
+<div style="display: grid; grid-template-columns: minmax(0,1fr) 40px minmax(0,1fr); gap: 0; margin-top: 40px; align-items: stretch">
+<div style="border: 1px solid #d9cfbe; padding: 28px"><div style="font-size: 11px; letter-spacing: 0.24em; color: #8f897d">現在</div><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.9; color: #5c5850">產品很好，卻不知道該在海外賣給誰、在哪裡賣。想把海外的好產品推廣到日本，卻找不到通往日本買家的路。</p></div>
+<div style="display: flex; align-items: center; justify-content: center; color: #9b7a2a; font-size: 18px">→</div>
+<div style="border: 1px solid #9b7a2a; padding: 28px"><div style="font-size: 11px; letter-spacing: 0.24em; color: #9b7a2a">交給我們之後</div><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.9; color: #1a1712">以自家品牌登上海外電商與群眾募資平台，展會與商談成為接單的入口。從日本到海外、從海外到日本，在維持自身定價的同時拓展銷路。</p></div>
+</div>
+<p style="margin: 28px 0 0; font-size: 15px; line-height: 1.9; color: #3d3a34">從選定目標市場與對象、建立英文與繁體中文的銷售頁面（電商與群眾募資）、參展與商談，到後續追蹤，一站式支援。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 32px; margin-top: 28px"><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">名單數第1名</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">日本國內展會中，參展攤位的名單獲取數</div></div><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">100筆</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">香港研討會的名單獲取數</div></div></div>
+</section>
+<section class="cap" style="animation-delay:.3s; padding: 80px 0; border-top: 1px solid #d9cfbe">
+<div style="font-family: Jost, sans-serif; font-size: 12px; letter-spacing: 0.24em; color: #9b7a2a">CASE 03 ｜ 活動企劃</div>
+<h2 style="margin: 20px 0 0; font-family: 'Noto Serif TC', serif; font-weight: 400; font-size: clamp(28px, 3vw, 42px); line-height: 1.45">讓職人與買家直接相遇的場域</h2>
+<div style="display: grid; grid-template-columns: minmax(0,1fr) 40px minmax(0,1fr); gap: 0; margin-top: 40px; align-items: stretch">
+<div style="border: 1px solid #d9cfbe; padding: 28px"><div style="font-size: 11px; letter-spacing: 0.24em; color: #8f897d">現在</div><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.9; color: #5c5850">買家看不見職人的臉，只能比價格。想辦活動，卻不知道能否聚集人潮，費用又該如何負擔。</p></div>
+<div style="display: flex; align-items: center; justify-content: center; color: #9b7a2a; font-size: 18px">→</div>
+<div style="border: 1px solid #9b7a2a; padding: 28px"><div style="font-size: 11px; letter-spacing: 0.24em; color: #9b7a2a">交給我們之後</div><p style="margin: 14px 0 0; font-size: 16px; line-height: 1.9; color: #1a1712">國內外買家與職人直接見面，因為愛上技藝與人而購買。費用由贊助支應，當下的相遇延續成下一張訂單。</p></div>
+</div>
+<p style="margin: 28px 0 0; font-size: 15px; line-height: 1.9; color: #3d3a34">從企劃、招募、爭取贊助到當天營運，一站式支援。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 32px; margin-top: 28px"><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">4個月300人</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">單一活動的招募人數</div></div><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">10家以上贊助</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">活動的企業贊助</div></div><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">10位以上講者</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">受邀的嘉賓講者</div></div><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">30場以上</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">主辦的活動場數</div></div><div style="padding: 18px 0; border-top: 1px solid #d9cfbe"><div style="font-family: 'Libre Baskerville', 'Noto Serif TC', serif; font-size: 26px; color: #9b7a2a">登上全國性報紙</div><div style="margin-top: 6px; font-size: 13px; line-height: 1.7; color: #6f6a60">主辦活動獲報紙報導</div></div></div>
+</section>
+<div style="border-top: 1px solid #d9cfbe"></div>
+</div>
+<section style="padding: 120px 56px 160px; text-align: center">
+<a class="btn" href="https://calendar.app.google/BVFS7uyBH1LfJZ9Z8" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 18px; min-height: 68px; padding: 0 48px; background: #1a1712; color: #f4ede1; text-decoration: none; font-size: 17px; letter-spacing: 0.1em">預約面談 <span aria-hidden="true">→</span></a>
+</section>
+<footer style="padding: 36px 56px; border-top: 1px solid #d9cfbe; font-size: 11px; letter-spacing: 0.2em; color: #8f897d">A-ONE ROAD CO., LTD. ｜ MAKE MATTER MATTER</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2880}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

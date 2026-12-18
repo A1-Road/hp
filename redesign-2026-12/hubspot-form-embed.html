@@ -1,0 +1,17 @@
+<!-- a-oneroad.com お問い合わせフォーム（今の本番 /contact と同じフォーム）
+     ポータル 246807977 / フォーム adc556cb-cfc8-4a4f-8350-fdadc91c052a / リージョン na2
+     改訂案の Contact ページでは、点線の仮枠（class="hs-preview"）のすぐ上に下の div があります。
+     本番ではこの div と script を置けばフォームが入り、仮枠は自動で隠れます（仮枠ごと削除しても構いません）。 -->
+<div class="hs-form-frame" data-region="na2" data-form-id="adc556cb-cfc8-4a4f-8350-fdadc91c052a" data-portal-id="246807977"></div>
+<script src="https://js-na2.hsforms.net/forms/embed/246807977.js" defer></script>
+
+<!-- 任意：今のサイトと同じく、送信データに「どこから来たか」を付ける場合 -->
+<script>
+window.addEventListener("hs-form-event:on-ready", function (event) {
+  var api = window.HubSpotFormsV4; if (!api) return;
+  var form = api.getFormFromEvent(event);
+  if (form.getFormId() === "adc556cb-cfc8-4a4f-8350-fdadc91c052a") {
+    form.setExtraSubmissionMetadata({ inquiry_type: "general", source: "a-oneroad.com" });
+  }
+});
+</script>

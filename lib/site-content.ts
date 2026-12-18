@@ -10,6 +10,7 @@ type ContentItem = Record<string, string>;
 const contentByLocale: Record<SiteLocale, ContentTree> = {
   ja: jaContent as ContentTree,
   en: enContent as ContentTree,
+  zh: enContent as ContentTree,
 };
 
 export async function getContentItem(page: string, section: string, item = "main"): Promise<ContentItem> {

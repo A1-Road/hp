@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/build-site-content.mjs && next build && next-sitemap",
+    "build": "node scripts/build-site-content.mjs && node scripts/build-redesign-pages.mjs && next build && next-sitemap",
     "dev": "next dev",
     "content": "node scripts/build-site-content.mjs",
     "sitemap": "next-sitemap",
