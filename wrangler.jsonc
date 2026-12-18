@@ -6,7 +6,7 @@
 	// This turns the finished Next.js build into .open-next/ before wrangler uploads it,
 	// so the default build settings deploy the site without extra dashboard config.
 	"build": {
-		"command": "npx opennextjs-cloudflare build --skipNextBuild"
+		"command": "npx opennextjs-cloudflare build"
 	},
 	// esbuild's keep-names injects `__name(...)` calls into scripts that libraries
 	// stringify (next-themes' theme script), which throws `__name is not defined`
