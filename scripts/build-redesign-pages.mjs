@@ -15,9 +15,9 @@ for (const [name, path] of Object.entries(pages)) {
     html = html.replace(/href="(Main|Cases|About|TamraCraft|Contact)(EN|ZH)?\.dc\.html(#[^"]*)?"/g,
       (_, p, s, hash) => `href="${href(locales[s ?? ""], pages[p])}${hash ?? ""}"`);
     html = html.replace(/href="#contact"/g, `href="${href(locale, "/contact")}"`);
-    // Logo without a target goes home; the Automobili Tamra site has no address yet, so it is shown as text.
+    // Logo without a target goes home; Automobili Tamra opens its own site in a new tab.
     html = html.replace(/<a href="#"( style="[^"]*">A-ONE ROAD<\/a>)/g, `<a href="${href(locale, "/")}"$1`);
-    html = html.replace(/<a href="#"( style="[^"]*">AUTOMOBILI TAMRA ↗)<\/a>/g, "<span$1</span>").replace(/AUTOMOBILI TAMRA ↗<\/span>/g, "AUTOMOBILI TAMRA</span>");
+    html = html.replace(/<a href="#"( style="[^"]*">AUTOMOBILI TAMRA ↗<\/a>)/g, `<a href="https://automobili-tamra.com/" target="_blank" rel="noopener"$1`);
     // Tamra Craft early-notice sign-up goes to the inquiry form until a dedicated form exists.
     html = html.replace(/<a class="btn" href="#"/g, `<a class="btn" href="${href(locale, "/contact")}"`);
     html = html.replace(/\/_blob\/95cad412b62d62f9dfffc4e60d783796/g, "/founder-tamura.png");
