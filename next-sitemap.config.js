@@ -14,7 +14,7 @@ const aiCrawlers = [
 ];
 module.exports = {
   siteUrl: SITE, generateRobotsTxt: true, generateIndexSitemap: false, changefreq: "monthly", priority: 0.7,
-  exclude: ["/api/*", "/admin/*", "/en", "/zh", "/en/*", "/zh/*", "/privacy-policy", "/icon*", "/apple-icon*"],
+  exclude: ["/api/*", "/admin/*", "/en", "/zh", "/en/*", "/zh/*", "/privacy-policy", "/tamra-craft/*", "/icon*", "/apple-icon*"],
   transform: async (config, path) => ({ loc: path, changefreq: config.changefreq, priority: path === "/" ? 1 : 0.7, lastmod: new Date().toISOString(), alternateRefs: pages.includes(path) ? alternates(path) : [] }),
   additionalPaths: async () => [
     ...pages.flatMap((p) => ["ja", "en", "zh"].map((l) => ({ loc: l === "ja" ? p : `/${l}${p === "/" ? "" : p}`, changefreq: "monthly", priority: p === "/" ? (l === "ja" ? 1 : 0.9) : 0.7, lastmod: new Date().toISOString(), alternateRefs: alternates(p) }))),

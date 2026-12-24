@@ -25,7 +25,7 @@ export const PAGE_COPY: Record<PagePath, Record<SiteLocale, Copy>> = {
     zh: { title: "公司概要｜創立緣由・理念・沿革・代表｜A-one Road", description: "A-one Road 株式會社（橫濱）的公司概要：創立緣由、理念「找回每個人應有的價值」、五項信條、2021年創立以來的沿革、代表董事田村一馬的經歷、地址與法人番號。" },
   },
   "/tamra-craft": {
-    ja: { title: "Tamra Craft｜自動車の世界観と日本の工房の技を重ねた工芸ブランド", description: "Tamra Craftは、自動車の世界観と日本の工房の技を重ねた工芸のブランド。チタンマフラーやブレーキディスクの焼け色から生まれた三つの色で、鉄瓶・銀瓶、茶器、鍋・土鍋、チタンの器を完全受注生産で届けます。" },
+    ja: { title: "Tamra Craft｜自動車の世界観と日本の工房の技を重ねた工芸ブランド", description: "Tamra Craftは、自動車の世界観と日本の工房の技を重ねた工芸のブランド。チタンマフラーやブレーキディスクの焼け色から生まれた三つの色の鉄瓶と銀器、そして町工場の台所用品を、完全受注生産で届けます。" },
     en: { title: "Tamra Craft｜A craft brand where car culture meets Japanese workshops", description: "Tamra Craft layers the world of the automobile onto the skill of Japanese workshops. Three colours drawn from heat-tinted titanium mufflers and glowing brake discs, on iron and silver kettles, tea ware, pots and titanium vessels, made to order." },
     zh: { title: "Tamra Craft｜融合汽車世界觀與日本工坊技藝的工藝品牌", description: "Tamra Craft 將汽車的世界觀與日本工坊的技藝相互疊合。以鈦合金排氣管與煞車碟盤的燒色為靈感的三種顏色，打造鐵瓶・銀瓶、茶器、鍋・土鍋與鈦器，完全接單生產。" },
   },
